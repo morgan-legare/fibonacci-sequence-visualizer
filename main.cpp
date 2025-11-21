@@ -1,3 +1,4 @@
+// Accurately displays the Fibonacci sequence up to the 93rd element
 #include <iostream>
 using namespace std;
 
@@ -5,7 +6,7 @@ using namespace std;
 // User input function
 int getInput() {
 	int n = 0;
-	cout << "Enter n: ";
+	cout << "Enter n (<94): ";
 	cin >> n;	
 	return n;
 }
@@ -37,6 +38,7 @@ void printSeq(int n) {
 
 
 int main() {
+	cout << "\nThis program accurately displays the Fibonacci sequence up to the 93rd element\n";
 	int n = getInput();	
 	printSeq(n);
 
